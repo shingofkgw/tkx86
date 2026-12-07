@@ -1,0 +1,72 @@
+10 cls
+20 locate 7,3
+30 print "B O N B A L L"
+40 locate 7,5
+50 print "Press S for /"
+60 locate 7,6
+70 print "Press B for \"
+80 locate 7,8
+90 print "Press any key"
+100 get k
+110 if k=0 then 100
+120 h=0
+130 cls
+140 s=0
+150 locate 1,1
+160 print "SCORE 0"
+170 locate 15,1
+180 print "HI";
+190 locate 18,1
+200 print h;
+210 x=13
+220 y=6
+230 u=rnd(2)*2-1
+240 v=0
+250 locate x,y
+260 print "o";
+270 wait 3
+280 n=x+u
+290 m=y+v
+300 if n<1 then 620
+310 if n>25 then 620
+320 if m<2 then 620
+330 if m>10 then 620
+340 c=scr(n,m)
+350 if c<>32 then 620
+360 s=s+1
+370 locate 7,1
+380 print s;
+390 get k
+400 if k="s" then 500
+410 if k="S" then 500
+420 if k="b" then 560
+430 if k="B" then 560
+440 locate x,y
+450 print " ";
+460 x=n
+470 y=m
+480 goto 250
+500 locate n,m
+510 print "/";
+520 t=u
+530 u=-v
+540 v=-t
+550 goto 250
+560 locate n,m
+570 print "\";
+580 t=u
+590 u=v
+600 v=t
+610 goto 250
+620 locate 9,6
+630 print "GAME OVER";
+640 if s>h then h=s
+650 wait 10
+660 get k
+670 if k<>0 then 660
+680 locate 7,8
+690 print "Press ";
+700 print "any key";
+710 get k
+720 if k=0 then 710
+730 goto 130

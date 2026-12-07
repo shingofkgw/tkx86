@@ -1,0 +1,26 @@
+Syslinux in tkx86.iso
+===========================
+
+tkx86.iso (the TKx86 installer, in Releases) contains three files
+that are not part of TKx86:
+
+  isolinux.bin, ldlinux.c32, memdisk
+
+What they are:
+  Parts of Syslinux 6.04, a boot loader by H. Peter Anvin et al.
+  (Copyright (C) 1994-2015). The installer uses them to start from
+  a USB memory or a CD. They are used unchanged.
+
+Where they come from:
+  The Ubuntu 24.04 packages "isolinux" and "syslinux-common"
+  (version 3:6.04~git20190206.bf6db5b4+dfsg1-3ubuntu3).
+
+License:
+  GNU General Public License, version 2
+  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+Source code (exactly this version):
+  https://launchpad.net/ubuntu/+source/syslinux/3:6.04~git20190206.bf6db5b4+dfsg1-3ubuntu3
+
+The Syslinux project:
+  https://www.syslinux.org/

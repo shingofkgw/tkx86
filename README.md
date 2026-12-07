@@ -1,0 +1,66 @@
+# TKx86 ver.1
+
+## About TKx86
+
+In 1976, NEC released the TK-80, an 8080 microcomputer board made as a training kit. It let people learn how a microprocessor works and how to operate it.
+
+TKx86 carries this idea forward. As a real-mode x86 OS, it turns a PC into a hands-on microcomputer board, so people can explore how a computer works.
+
+![TKx86 screen 1](images/screen1.png)
+
+- TKx86 has 10 **Cabinets** with 100 drawers in all. The drawers hold **Punch Cards** (programs and texts).
+- On the **Table**, you type machine code, and run it with the **CardReader**.
+- The **Display** shows guides and messages.
+- The **LEDs** show the last key pressed, a memory address and the data at that address.
+
+![TKx86 screen 2](images/screen2.png)
+
+A small DOS and BASIC are inside.
+
+Sample programs (and games) are ready in the Cabinets.
+
+A Picture Viewer is in the Cabinets too: it shows a BMP, JPG or GIF (even a moving GIF) from a USB memory with colored characters, and keeps it in a drawer.
+
+## How it was made
+
+The author is not a programmer. All the code was written by Claude (AI).
+
+## Download
+
+The installer (tkx86.iso) is in [Releases](https://github.com/shingofkgw/tkx86/releases).
+
+## Documents
+
+- [Manual](docs/manual.md): how to install and use TKx86
+- [Specification](docs/spec.md): for engineers
+
+> TKx86 erases everything on the PC it is installed on.
+> Read the Manual before you install it.
+
+## License
+
+TKx86 and its own programs are free. Anyone can use, change and share them. There is no warranty.
+
+Not included in this: the installer (tkx86.iso) contains three files of **Syslinux 6.04** (isolinux.bin, ldlinux.c32, memdisk) by H. Peter Anvin et al., under the GNU GPL version 2. They are not in this repository. See [SYSLINUX.txt](SYSLINUX.txt) for where they come from and their source code.
+
+The games in Credits below are not included in it either, as far as they use the original programs.
+
+## Credits
+
+The following sample games are based on programs from Micom BASIC Magazine (Dempa Shimbunsha):
+
+- Space Battle: GIVERS by Bugtarou (March 1989)
+- Kungfu: KAKUTOUGI by MORI (July 1985)
+- Dash World: PAC-WORLD by Toru Matsushima (March 1986)
+
+If an original author asks, the game will be removed.
+
+The following games introduce classic computer games, as small tributes (the code is new):
+
+- OXO: OXO by A. S. Douglas (1952, EDSAC)
+- P●ng: Pong by Allan Alcorn (1972, Atari arcade)
+
+The sample pictures for the Picture Viewer are in the public domain:
+
+- Hokusai Wave: The Great Wave off Kanagawa by Katsushika Hokusai (c.1831)
+- RunningHorse: The Horse in Motion by Eadweard Muybridge (1878)

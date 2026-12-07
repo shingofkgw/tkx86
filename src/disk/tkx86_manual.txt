@@ -1,0 +1,87 @@
+=== Manual ===
+
+--- Basic Concept ---
+
+1) 5 units
+ Cabinet: stores punch cards
+ Table: your workspace
+ CardReader: reads punch cards
+ Display: guides and messages
+ TKx86 LEDs: show system status
+
+2) Cabinet
+ 100 drawers (00-99)
+
+3) Types of data
+ Program (P): machine code (Hex)
+ Text (T): plain text
+
+4) Table
+ Hx Mode to edit a Program (P)
+ Tx Mode to edit a Text (T)
+
+5) TKx86 LEDs
+ Upper left: the last key
+ Lower left: memory address
+ Right: data at the address
+
+--- Operation ---
+
+6) Keys
+ [Tab]: move to another unit
+ [Esc]: quit the operation
+
+7) At Cabinet
+ [Esc]: ready to switch off
+
+8) At Table (Hx Mode)
+ To run a Program, set its
+ punch card in the CardReader
+
+9) Shortcut
+ Ctrl+R: run the selected P
+
+10) DOS
+ [F10]: DOS mode
+
+--- Advanced ---
+
+11) Other data types
+ Internal Program (I):
+  runs in the TKx86 Display
+ BASIC Program (B):
+  BASIC code as text
+
+12) BASIC (DOS > BASIC)
+ B can be loaded and saved
+ Commands: cload, csave
+
+13) Shortcut
+ Ctrl+B: go to BASIC
+
+14) How to make I or B data
+ Use the DOS command: chtype
+
+--- To Take Data in ---
+
+You can bring data from Windows
+ or Linux into TKx86 by USB
+Select a blank drawer
+[F8]: read the USB
+
+ tkx86p.txt  <- P as Hex text
+ tkx86p.bin  <- P as binary
+ tkx86t.txt  <- T (or B)
+
+* File names must be as above
+* Put the file at the top of
+  the USB (not in a subfolder)
+* For BASIC, change T into B
+  with chtype (see 14)
+
+--- Sample Programs ---
+
+Sample P, I and B data are in
+ the Cabinet
+They show how each type of
+ data works

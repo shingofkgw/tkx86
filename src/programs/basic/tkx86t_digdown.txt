@@ -1,0 +1,247 @@
+10 cls
+14 locate 7,3
+18 print "- DIG DOWN -"
+22 locate 7,5
+26 print "Arrows: Move"
+30 locate 7,6
+34 print "Up/Dn: Ladder"
+38 locate 7,7
+42 print "Space : Dig"
+46 locate 7,9
+50 print "Press any key"
+54 get k
+58 if k=0 then 54
+62 h=0
+66 cls
+70 s=0
+74 e=30
+78 z=20
+82 o=0
+86 r=94
+90 goto 726
+94 o=o+1
+98 if o<9 then 86
+102 x=6
+106 y=5
+110 d=1
+114 w=95
+118 v=126
+122 goto 846
+126 m=25
+130 n=10
+134 l=-1
+138 p=146
+142 goto 918
+146 q=154
+150 goto 814
+154 wait 1
+158 k=0
+162 get c
+166 if c=0 then 178
+170 k=c
+174 goto 162
+178 if k=29 then 310
+182 if k=28 then 346
+186 if k=30 then 370
+190 if k=31 then 398
+194 if k=32 then 414
+198 if w<>32 then 222
+202 a=x
+206 b=y+1
+210 o=0
+214 r=222
+218 goto 478
+222 f=f+1
+226 if f>4 then 610
+230 t=t+1
+234 if t<z then 154
+238 t=0
+242 r=250
+246 goto 726
+250 y=y-1
+254 n=n-1
+258 s=s+10
+262 if s>499 then z=15
+266 locate 1,1
+270 print "           ";
+274 print "           ";
+278 print "   ";
+282 if y<2 then 942
+286 if n>1 then 302
+290 n=10
+294 p=302
+298 goto 918
+302 q=154
+306 goto 814
+310 if d=0 then 326
+314 d=0
+318 v=198
+322 goto 846
+326 a=x-1
+330 b=y
+334 o=1
+338 r=198
+342 goto 478
+346 if d=1 then 362
+350 d=1
+354 v=198
+358 goto 846
+362 a=x+1
+366 goto 330
+370 if w<>72 then 198
+374 if y<3 then 198
+378 a=x
+382 b=y-1
+386 o=0
+390 r=198
+394 goto 478
+398 if w<>72 then 198
+402 a=x
+406 b=y+1
+410 goto 386
+414 a=x+1
+418 if d=0 then a=x-1
+422 if a<1 then 198
+426 if a>25 then 198
+430 c=scr(a,y)
+434 locate a,y
+438 if c=95 then 454
+442 if c<>32 then 198
+446 print "_";
+450 goto 458
+454 print " ";
+458 e=e-2
+462 q=470
+466 goto 814
+470 if e<1 then 942
+474 goto 198
+478 if b>10 then 942
+482 if a<1 then goto r
+486 if a>25 then goto r
+490 c=scr(a,b)
+494 i=x
+498 j=y
+502 u=w
+506 v=514
+510 goto 870
+514 x=a
+518 y=b
+522 w=c
+526 if c=38 then 566
+530 if c<>43 then 558
+534 if o=0 then 558
+538 w=95
+542 s=s+30
+546 if e<90 then e=e+10
+550 q=558
+554 goto 814
+558 v=r
+562 goto 846
+566 w=g
+570 e=e-15
+574 q=582
+578 goto 814
+582 if e<1 then 942
+586 v=594
+590 goto 846
+594 m=25
+598 n=10
+602 p=r
+606 goto 918
+610 f=0
+614 i=m
+618 j=n
+622 u=g
+626 v=634
+630 goto 870
+634 if rnd(z)>0 then 646
+638 if x>m then l=1
+642 if x<m then l=-1
+646 if m+l<1 then l=1
+650 if m+l>25 then l=-1
+654 m=m+l
+658 if y>n then n=n+1
+662 if y<n then n=n-1
+666 c=scr(m,n)
+670 if c=112 then 694
+674 if c=113 then 694
+678 g=c
+682 locate m,n
+686 print "&";
+690 goto 230
+694 e=e-15
+698 q=706
+702 goto 814
+706 if e<1 then 942
+710 m=25
+714 n=10
+718 p=230
+722 goto 918
+726 locate 1,10
+730 print
+734 print
+738 c=2+rnd(2)
+742 for i=1 to c
+746 a=1+rnd(21)
+750 b=a+2+rnd(5)
+754 if b>25 then b=25
+758 locate a,10
+762 for j=a to b
+766 print "_";
+770 next j
+774 if rnd(3)>0 then 790
+778 u=a+rnd(b-a+1)
+782 locate u,10
+786 print "H";
+790 next i
+794 c=3+s/50
+798 if rnd(c)>1 then 810
+802 locate 1+rnd(25),10
+806 print "+";
+810 goto r
+814 if e<0 then e=0
+818 locate 1,1
+822 print "E ";e;"  ";
+826 locate 7,1
+830 print "SCORE ";s;
+834 locate 19,1
+838 print "HI ";h;
+842 goto q
+846 locate x,y
+850 if d=0 then 862
+854 print "p";
+858 goto v
+862 print "q";
+866 goto v
+870 locate i,j
+874 if u=95 then 894
+878 if u=72 then 902
+882 if u=43 then 910
+886 print " ";
+890 goto v
+894 print "_";
+898 goto v
+902 print "H";
+906 goto v
+910 print "+";
+914 goto v
+918 if x<>m then 926
+922 if y=n then n=n-1
+926 g=scr(m,n)
+930 locate m,n
+934 print "&";
+938 goto p
+942 locate 9,6
+946 print "GAME OVER";
+950 if s>h then h=s
+954 q=962
+958 goto 814
+962 wait 10
+966 get k
+970 if k<>0 then 966
+974 locate 7,8
+978 print "Press ";
+982 print "any key";
+986 get k
+990 if k=0 then 986
+994 goto 66
