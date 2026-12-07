@@ -13,11 +13,13 @@ TKx86 carries this idea forward. As a real-mode x86 OS, it turns a PC into a han
 - The **Display** shows guides and messages.
 - The **LEDs** show the last key pressed, a memory address and the data at that address.
 
-![TKx86 screen 2](images/screen2.png)
-
 A small DOS and BASIC are inside.
 
+![TKx86 screen 2](images/screen2.png)
+
 Sample programs (and games) are ready in the Cabinets.
+
+![TKx86 screen 3](images/screen3.png)
 
 A Picture Viewer is in the Cabinets too: it shows a BMP, JPG or GIF (even a moving GIF) from a USB memory with colored characters, and keeps it in a drawer.
 
