@@ -18,4 +18,12 @@ BALUS           additional-programs/balus/
               A full-scale version of the Hx Mode: look at the code of
               any program, even TKx86 itself, and change it.
               (writes to the TKx86 disk only when you save)
+
+SPACWR          additional-programs/spacwr/
+              A space war game of 1971, played by typing numbers.
+              The screen is a teletype: lines are printed one by one.
+
+THE DUNGEON     additional-programs/the-dungeon/
+              A dungeon game in the spirit of pedit5 (1975), one of the
+              first computer RPGs. Draw your map on the graph paper.
 ```
