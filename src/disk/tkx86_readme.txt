@@ -1,4 +1,16 @@
-=== ReadMe 2027-1 (ver.1) ===
+=== ReadMe Full 2027-1 ===
+
+TKx86 ver.1 with all the
+ programs made up to now.
+
+ Cabinet 0: about TKx86, samples
+ Cabinet 1: games
+ Cabinet 2: Internal Programs
+ Cabinet 3: BASIC Programs
+ Cabinet 4: tools
+
+* Each drawer has a Note that
+  tells what is in it.
 
 --- A real-mode x86 OS ---
 

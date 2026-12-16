@@ -12,7 +12,8 @@ To use TKx86, the .iso in Releases is enough (see the [Manual](manual.md)).
 - `programs/`: the programs in the drawers
   - `sample_programs/`: Sample P1-P3 (Cabinet 0)
   - `external/`: OXO, P●ng, Dash World, Kungfu, Space Battle,
-    Picture Viewer (`pv/`) (Cabinet 1)
+    SPACWR, THE DUNGEON, PINBALL (Cabinet 1);
+    Picture Viewer (`pv/`), BALUS, Drawer to USB (Cabinet 4)
   - `internal/`: Clock, Calc, Matrix, Block, Pacpac (Cabinet 2)
   - `basic/`: the BASIC programs (Cabinet 3)
 
@@ -52,6 +53,9 @@ In `src/`, make a folder `build/`, then run these in this order.
    nasm -f bin programs/internal/pacpac.asm -o build/pacpac.bin
    ```
 
+   SPACWR, THE DUNGEON, PINBALL, BALUS and Drawer to USB are already built:
+   their `bin/tkx86p.bin` is used as it is. Each README.md tells how to build it.
+
 2. TKx86 itself:
 
    ```
@@ -61,13 +65,7 @@ In `src/`, make a folder `build/`, then run these in this order.
 3. The disk image (TKx86 and the 100 drawers):
 
    ```
-   nasm -f bin -i build/ -i disk/ -i programs/basic/ disk/tkx86_disk.asm -o build/tkx86.img
-   ```
-
-   For TKx86 Full, run this instead (the other steps are the same):
-
-   ```
-   nasm -f bin -DFULL -i build/ -i disk/ -i programs/basic/ -i ../additional-programs/ disk/tkx86_disk.asm -o build/tkx86.img
+   nasm -f bin -i build/ -i disk/ -i programs/basic/ -i programs/external/ disk/tkx86_disk.asm -o build/tkx86.img
    ```
 
 4. The installer and the .iso:
@@ -78,23 +76,22 @@ In `src/`, make a folder `build/`, then run these in this order.
    nasm -f bin -i build/ -i installer/ -i syslinux/ installer/tkx86_iso.asm -o build/tkx86_setup.iso
    ```
 
-`build/tkx86_setup.iso` is the installer.
-In Releases its name is `tkx86.iso` (ver.1) or `tkx86-full.iso` (Full).
+`build/tkx86_setup.iso` is the installer. In Releases its name is `tkx86-full.iso`.
 `build/tkx86.img` alone can also be started in QEMU as a hard disk.
 
 The Picture Viewer needs a 386 or later.
 TKx86 itself and the other programs use only 8086 code.
 
-## TKx86 Full
+## The next Full
 
-Full is TKx86 ver.1 (TKx86 itself is not changed) with the programs in `additional-programs/`.
-Its number is the year and the count in that year: 2027-1, 2027-2, 2028-1.
+The number of Full is the year and the count in that year: 2027-1, 2027-2, 2028-1.
 
-To make a new Full:
+1. Move the new programs from `additional-programs/` to `src/programs/external/`.
+2. Put them into empty drawers in `src/disk/tkx86_disk.asm`.
+3. Change the number in `src/disk/tkx86_readme.txt`.
+4. Build.
 
-1. Add the new program to the `%ifdef FULL` parts of `src/disk/tkx86_disk.asm`.
-2. Change the number in `src/disk/tkx86_readme_full.txt`.
-3. Build with `-DFULL`.
+The source of an older version is kept under its tag (such as `v1.0`).
 
 ## Installer
 

@@ -1,26 +1,19 @@
 ; =============================================================================
-; TKx86 disk image (tkx86.img): boot sector + TKx86 + 100 drawers = 26,112 sectors (13,369,344 bytes)
-; Build : nasm -f bin tkx86.asm -o tkx86.bin
-;         nasm -f bin tkx86_disk.asm -o tkx86.img     (incbin "tkx86.bin" and the programs)
+; TKx86 Full disk image (tkx86.img): boot sector + TKx86 + 100 drawers = 26,112 sectors (13,369,344 bytes)
+; Build : see docs/build.md.
 ; Layout: LBA 0 boot sector (+ partition table: one active partition, type 7Fh, LBA 1 - end)
 ;         LBA 1-511 TKx86 (loaded to 1000:0100)
 ;         LBA 512 + d*256 .. +255 drawer d (0-99); the last sector of a drawer = its label
-; Drawers: (2026-12-02: the new order)
-;          Cabinet 0: 00 ReadMe (T), 01 Manual (T), 02-04 Sample P1-P3 (P),
-;                     08 Hokusai Wave, 09 RunningHorse (T: pictures for Picture Viewer)
-;          Cabinet 1: 10 OXO, 11 P(dot)ng, 12 Dash World, 13 Kungfu, 14 Space Battle,
-;                     15 Picture View (P)
+; This is the disk of TKx86 Full 2027-1: TKx86 ver.1 with all the programs made since then.
+;         (For the disk of ver.1, see the tag v1.0.)
+; Drawers: Cabinet 0: 00 ReadMe (tkx86_readme.txt), 01 Manual, 02-04 Sample P1-P3,
+;                     08 Hokusai Wave, 09 RunningHorse
+;          Cabinet 1 (games): 10 OXO, 11 P(dot)ng, 12 Dash World, 13 Kungfu, 14 Space Battle,
+;                     15 SPACWR, 16 THE DUNGEON, 17 PINBALL
 ;          Cabinet 2: 20 Clock, 21 Calc, 22 Matrix, 23 Block, 24 Pacpac (I)
-;          Cabinet 3: 30 Bonball, 31 Dig Down (B). The rest: empty.
-; TKx86 Full (2027-1): the same TKx86 ver.1, with all the programs made since then.
-;         Build it with -DFULL -i ../additional-programs/ (without -DFULL: ver.1, not changed).
-;          Cabinet 0: 00 = tkx86_readme_full.txt (says which Full it is: change it in every new Full)
-;          Cabinet 1 (games): 10-14 as in ver.1, 15 SPACWR, 16 THE DUNGEON, 17 PINBALL
+;          Cabinet 3: 30 Bonball, 31 Dig Down (B)
 ;          Cabinet 4 (tools): 40 Picture View (15 in ver.1), 41 BALUS, 42 Drawer2USB
-; Needs  : the .bin of every program above in this folder (build.bat makes them first), and the
-;          texts as they are: tkx86_readme.txt, tkx86_manual.txt, tkx86t_bonball.txt, tkx86t_digdown.txt,
-;          tkx86t_hokusai.txt, tkx86t_horse.txt (pictures as Picture Viewer saves them: "TKPIC ...")
-;          (ASCII, CR LF; a T / B drawer is its text, the size = the file size).
+;          The rest: empty.
 ; Boot  : BIOS loads LBA 0 to 0000:7C00 (DL = boot drive). It loads TKx86 sector by sector
 ;         (INT 13h AH=42h, or CHS AH=02h without it), then CS = DS = ES = SS = 1000, SP = FFFE,
 ;         DL = boot drive, JMP 1000:0100. On a read error: "TKx86: disk read error" and stop.
@@ -226,11 +219,7 @@ OS_SECTORS      equ (os_end - os_start + 511) / 512
 
     DRAWER_AT 0             ; ReadMe (T)
 d00:
-%ifdef FULL
-        incbin "tkx86_readme_full.txt"
-%else
         incbin "tkx86_readme.txt"
-%endif
 d00e:
     DRAWER_END d00
     DRAWER_LABEL "ReadMe", 2, d00e - d00, "About TKx86: what it is, how", "it was made, and where to find", "more.", " "
@@ -303,13 +292,6 @@ d14e:
     DRAWER_END d14
     DRAWER_LABEL "Space Battle", 1, PSIZE(d14, d14e), "A shooting game in the style", "of 1980s home computers. It", "redraws 19 chars of the font", "to make the shapes."
 
-%ifndef FULL
-    DRAWER_AT 15            ; Picture View (P): Picture Viewer ver.1 (pv folder, CPU 386 or later)
-d15:    incbin "pv.bin"
-d15e:
-    DRAWER_END d15
-    DRAWER_LABEL "Picture View", 1, PSIZE(d15, d15e), "Picture Viewer (PV): shows a", "BMP, JPG or GIF (moving too)", "from USB and saves it.", "Samples: Cabinet 0, 08 / 09."
-%else
     DRAWER_AT 15            ; SPACWR (P)
 d15:    incbin "spacwr/bin/tkx86p.bin"
 d15e:
@@ -327,7 +309,6 @@ d17:    incbin "pinball/bin/tkx86p.bin"
 d17e:
     DRAWER_END d17
     DRAWER_LABEL "PINBALL", 1, PSIZE(d17, d17e), "A pinball table made only of", "green characters. Inspired by", "a game for the Commodore PET", "(1980)."
-%endif
 
 ; ---------------------------------------------------------------- Cabinet 2: Internal programs (I)
 
@@ -375,8 +356,7 @@ d31e:
     DRAWER_END d31
     DRAWER_LABEL "Dig Down", 4, d31e - d31, "A BASIC game. It shows how to", "scroll with print, and goto", "used in place of gosub.", " "
 
-%ifdef FULL
-; ---------------------------------------------------------------- Cabinet 4: tools (P), only in Full
+; ---------------------------------------------------------------- Cabinet 4: tools (P)
 
     DRAWER_AT 40            ; Picture View (P): the same as drawer 15 in ver.1
 d40:    incbin "pv.bin"
@@ -395,6 +375,5 @@ d42:    incbin "drawer-to-usb/bin/tkx86p.bin"
 d42e:
     DRAWER_END d42
     DRAWER_LABEL "Drawer2USB", 1, PSIZE(d42, d42e), "Drawer to USB: writes a drawer", "to tkx86d.txt on a USB memory.", "* Use a USB memory with no", "files you need to keep."
-%endif
 
     times DISK_SECTORS * 512 - ($ - $$) db 0    ; the drawers after: empty

@@ -1,8 +1,8 @@
-Syslinux in tkx86.iso and tkx86-full.iso
-========================================
+Syslinux in tkx86-full.iso
+==========================
 
-tkx86.iso and tkx86-full.iso (the TKx86 installers, in Releases)
-contain three files that are not part of TKx86:
+tkx86-full.iso (the TKx86 installer, in Releases) contains three
+files that are not part of TKx86:
 
   isolinux.bin, ldlinux.c32, memdisk
 
@@ -21,6 +21,8 @@ License:
 
 Source code (exactly this version):
   https://launchpad.net/ubuntu/+source/syslinux/3:6.04~git20190206.bf6db5b4+dfsg1-3ubuntu3
+
+The older installer (tkx86.iso, ver.1) contains the same three files.
 
 The Syslinux project:
   https://www.syslinux.org/

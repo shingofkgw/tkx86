@@ -29,21 +29,18 @@ The author is not a programmer. All the code was written by Claude (AI).
 
 ## Download
 
-The installers are in [Releases](https://github.com/shingofkgw/tkx86/releases).
-There are two, and TKx86 itself is the same in both:
+Download the installer: [tkx86-full.iso](https://github.com/shingofkgw/tkx86/releases/latest/download/tkx86-full.iso)
 
-- **TKx86 Full** (tkx86-full.iso): with all the programs. Choose this one if you are new to TKx86.
-  It has a number such as 2027-1 (the first Full of 2027).
-- **TKx86 ver.1** (tkx86.iso): with the first programs only.
-  You can add the [additional programs](additional-programs/additional-programs.md) that you like.
+It has TKx86 and all the programs. (Older versions are in [Releases](https://github.com/shingofkgw/tkx86/releases).)
 
-If you already use TKx86, you do not need Full: add the programs one by one.
-Installing again erases everything in your drawers.
+If you already use TKx86, you do not need to install it again:
+installing erases everything in your drawers. Add the [programs](src/programs/README.md) that you like, one by one.
 
 ## Documents
 
 - [Manual](docs/manual.md): how to install and use TKx86
-- [Additional programs](additional-programs/additional-programs.md): made after ver.1
+- [Programs](src/programs/README.md): what is in the Cabinets
+- [Additional programs](additional-programs/additional-programs.md): new programs that are not in the .iso yet
 - [Specification](docs/spec.md): for engineers
 
 > TKx86 erases everything on the PC it is installed on.
@@ -53,7 +50,7 @@ Installing again erases everything in your drawers.
 
 TKx86 and its own programs are free. Anyone can use, change and share them. There is no warranty.
 
-Not included in this: the installers (tkx86.iso, tkx86-full.iso) contain three files of **Syslinux 6.04** (isolinux.bin, ldlinux.c32, memdisk) by H. Peter Anvin et al., under the GNU GPL version 2. They are not in this repository. See [SYSLINUX.txt](SYSLINUX.txt) for where they come from and their source code.
+Not included in this: the installer (tkx86-full.iso, and the older tkx86.iso) contains three files of **Syslinux 6.04** (isolinux.bin, ldlinux.c32, memdisk) by H. Peter Anvin et al., under the GNU GPL version 2. They are not in this repository. See [SYSLINUX.txt](SYSLINUX.txt) for where they come from and their source code.
 
 The games in Credits below are not included in it either, as far as they use the original programs.
 
@@ -71,9 +68,6 @@ The following games introduce classic computer games, as small tributes (the cod
 
 - OXO: OXO by A. S. Douglas (1952, EDSAC)
 - P●ng: Pong by Allan Alcorn (1972, Atari arcade)
-
-So do these, which are in Full and in the additional programs:
-
 - SPACWR: the space war game by Mike Mayfield (1971)
 - THE DUNGEON: pedit5 "The Dungeon" by Rusty Rutherford (1975, PLATO)
 - PINBALL: Pinball by AAT - DON Productions (1980, Commodore PET)

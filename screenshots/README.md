@@ -12,7 +12,7 @@ An I program, running in the Display of TKx86.
 
 ![BALUS](balus.png)
 
-BALUS with Sample P3 loaded. ([additional programs](../additional-programs/additional-programs.md))
+BALUS with Sample P3 loaded. ([programs](../src/programs/README.md))
 
 ## Sample P3
 
