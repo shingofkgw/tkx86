@@ -1,8 +1,8 @@
-Syslinux in tkx86.iso
-===========================
+Syslinux in tkx86.iso and tkx86-full.iso
+========================================
 
-tkx86.iso (the TKx86 installer, in Releases) contains three files
-that are not part of TKx86:
+tkx86.iso and tkx86-full.iso (the TKx86 installers, in Releases)
+contain three files that are not part of TKx86:
 
   isolinux.bin, ldlinux.c32, memdisk
 

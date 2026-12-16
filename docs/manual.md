@@ -19,7 +19,9 @@ Later, you can install another OS on this PC again (you need its media).
 
 ### Installer
 
-The TKx86 installer comes as an .iso file (tkx86.iso).
+The TKx86 installer comes as an .iso file:
+tkx86-full.iso (with all the programs) or tkx86.iso (ver.1, with the first programs only).
+They are installed in the same way.
 You can make a USB installer or a CD installer from it.
 
 #### USB memory
@@ -167,4 +169,5 @@ Put the USB memory into the PC before you turn it on.
 ## Sample Programs
 
 Sample programs are in Cabinets 0-3.
+In TKx86 Full, games are in Cabinet 1, and tools are in Cabinet 4.
 Choose a drawer and see its Note.

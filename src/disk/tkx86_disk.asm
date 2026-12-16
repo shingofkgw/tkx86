@@ -12,6 +12,11 @@
 ;                     15 Picture View (P)
 ;          Cabinet 2: 20 Clock, 21 Calc, 22 Matrix, 23 Block, 24 Pacpac (I)
 ;          Cabinet 3: 30 Bonball, 31 Dig Down (B). The rest: empty.
+; TKx86 Full (2027-1): the same TKx86 ver.1, with all the programs made since then.
+;         Build it with -DFULL -i ../additional-programs/ (without -DFULL: ver.1, not changed).
+;          Cabinet 0: 00 = tkx86_readme_full.txt (says which Full it is: change it in every new Full)
+;          Cabinet 1 (games): 10-14 as in ver.1, 15 SPACWR, 16 THE DUNGEON, 17 PINBALL
+;          Cabinet 4 (tools): 40 Picture View (15 in ver.1), 41 BALUS, 42 Drawer2USB
 ; Needs  : the .bin of every program above in this folder (build.bat makes them first), and the
 ;          texts as they are: tkx86_readme.txt, tkx86_manual.txt, tkx86t_bonball.txt, tkx86t_digdown.txt,
 ;          tkx86t_hokusai.txt, tkx86t_horse.txt (pictures as Picture Viewer saves them: "TKPIC ...")
@@ -220,7 +225,12 @@ OS_SECTORS      equ (os_end - os_start + 511) / 512
 ; ---------------------------------------------------------------- Cabinet 0: about TKx86, samples
 
     DRAWER_AT 0             ; ReadMe (T)
-d00:    incbin "tkx86_readme.txt"
+d00:
+%ifdef FULL
+        incbin "tkx86_readme_full.txt"
+%else
+        incbin "tkx86_readme.txt"
+%endif
 d00e:
     DRAWER_END d00
     DRAWER_LABEL "ReadMe", 2, d00e - d00, "About TKx86: what it is, how", "it was made, and where to find", "more.", " "
@@ -293,11 +303,31 @@ d14e:
     DRAWER_END d14
     DRAWER_LABEL "Space Battle", 1, PSIZE(d14, d14e), "A shooting game in the style", "of 1980s home computers. It", "redraws 19 chars of the font", "to make the shapes."
 
+%ifndef FULL
     DRAWER_AT 15            ; Picture View (P): Picture Viewer ver.1 (pv folder, CPU 386 or later)
 d15:    incbin "pv.bin"
 d15e:
     DRAWER_END d15
     DRAWER_LABEL "Picture View", 1, PSIZE(d15, d15e), "Picture Viewer (PV): shows a", "BMP, JPG or GIF (moving too)", "from USB and saves it.", "Samples: Cabinet 0, 08 / 09."
+%else
+    DRAWER_AT 15            ; SPACWR (P)
+d15:    incbin "spacwr/bin/tkx86p.bin"
+d15e:
+    DRAWER_END d15
+    DRAWER_LABEL "SPACWR", 1, PSIZE(d15, d15e), "A space war game of 1971,", "played by typing numbers.", "The screen is a teletype: the", "lines are printed one by one."
+
+    DRAWER_AT 16            ; THE DUNGEON (P)
+d16:    incbin "the-dungeon/bin/tkx86p.bin"
+d16e:
+    DRAWER_END d16
+    DRAWER_LABEL "THE DUNGEON", 1, PSIZE(d16, d16e), "A dungeon game in the spirit", "of pedit5 (1975), one of the", "first computer RPGs. Draw your", "map on the graph paper."
+
+    DRAWER_AT 17            ; PINBALL (P)
+d17:    incbin "pinball/bin/tkx86p.bin"
+d17e:
+    DRAWER_END d17
+    DRAWER_LABEL "PINBALL", 1, PSIZE(d17, d17e), "A pinball table made only of", "green characters. Inspired by", "a game for the Commodore PET", "(1980)."
+%endif
 
 ; ---------------------------------------------------------------- Cabinet 2: Internal programs (I)
 
@@ -344,5 +374,27 @@ d31:    incbin "tkx86t_digdown.txt"
 d31e:
     DRAWER_END d31
     DRAWER_LABEL "Dig Down", 4, d31e - d31, "A BASIC game. It shows how to", "scroll with print, and goto", "used in place of gosub.", " "
+
+%ifdef FULL
+; ---------------------------------------------------------------- Cabinet 4: tools (P), only in Full
+
+    DRAWER_AT 40            ; Picture View (P): the same as drawer 15 in ver.1
+d40:    incbin "pv.bin"
+d40e:
+    DRAWER_END d40
+    DRAWER_LABEL "Picture View", 1, PSIZE(d40, d40e), "Picture Viewer (PV): shows a", "BMP, JPG or GIF (moving too)", "from USB and saves it.", "Samples: Cabinet 0, 08 / 09."
+
+    DRAWER_AT 41            ; BALUS (P): it writes to the disk only when you save
+d41:    incbin "balus/bin/tkx86p.bin"
+d41e:
+    DRAWER_END d41
+    DRAWER_LABEL "BALUS", 1, PSIZE(d41, d41e), "Look at the code of any", "program, even TKx86, and", "change it. * If you save TKx86", "[F9], TKx86 may not start."
+
+    DRAWER_AT 42            ; Drawer to USB (P): the name has 12 characters at most
+d42:    incbin "drawer-to-usb/bin/tkx86p.bin"
+d42e:
+    DRAWER_END d42
+    DRAWER_LABEL "Drawer2USB", 1, PSIZE(d42, d42e), "Drawer to USB: writes a drawer", "to tkx86d.txt on a USB memory.", "* Use a USB memory with no", "files you need to keep."
+%endif
 
     times DISK_SECTORS * 512 - ($ - $$) db 0    ; the drawers after: empty

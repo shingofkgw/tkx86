@@ -1,11 +1,16 @@
-# TKx86 additional programs (not preinstalled)
+# TKx86 additional programs
 
-These programs are not in the TKx86 disk. Get them here when you need them.
-(The programs in the Cabinets from the start are in `src/programs/`.)
+Programs made after TKx86 ver.1.
+
+- **TKx86 Full** has them in its Cabinets from the start (games: Cabinet 1, tools: Cabinet 4).
+- If you use **TKx86 ver.1**, add the ones you like from here.
+
+All the programs below are in Full 2027-1.
+(The programs that came with ver.1 are in `src/programs/`.)
 
 Each program has its own folder in `additional-programs/`: README.md (how to use it),
 `bin/tkx86p.bin` (the program) and `src/` (the source code).
-To use one, put its `tkx86p.bin` on a USB memory and load it into an empty drawer.
+To add one, put its `tkx86p.bin` on a USB memory and load it into an empty drawer.
 See "Bring Data in from Windows or Linux" in the [Manual](../docs/manual.md).
 
 ```
