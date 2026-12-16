@@ -26,4 +26,8 @@ SPACWR          additional-programs/spacwr/
 THE DUNGEON     additional-programs/the-dungeon/
               A dungeon game in the spirit of pedit5 (1975), one of the
               first computer RPGs. Draw your map on the graph paper.
+
+PINBALL         additional-programs/pinball/
+              A pinball table made only of green characters, inspired by
+              a game for the Commodore PET (1980).
 ```
