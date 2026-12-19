@@ -54,4 +54,4 @@ Based on KAKUTOUGI by MORI (Micom BASIC Magazine, July 1985).
 
 ![Dash World](dash-world.png)
 
-Based on PAC-WORLD by Toru Matsushima (Micom BASIC Magazine, March 1986).
+Based on PAC-WORLD by Tetsu Matsushima (Micom BASIC Magazine, March 1986).
