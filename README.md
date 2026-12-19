@@ -71,6 +71,7 @@ The following games introduce classic computer games, as small tributes (the cod
 - SPACWR: the space war game by Mike Mayfield (1971)
 - THE DUNGEON: pedit5 "The Dungeon" by Rusty Rutherford (1975, PLATO)
 - PINBALL: Pinball by AAT - DON Productions (1980, Commodore PET)
+- TRAC 10: Gran Trak 10 by Atari (1974, arcade); the dots of the track are copied from its screen
 
 The sample pictures for the Picture Viewer are in the public domain:
 
