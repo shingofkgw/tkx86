@@ -2,5 +2,12 @@
 
 New programs are put here first, until they go into the next installer (.iso).
 
-**There are none now.** All the programs made so far are in tkx86-full.iso (Full 2027-1).
+| Program | | Folder |
+|---|---|---|
+| [TRAC 10](trac10/README.md) | drive a car around a track of dots, in the spirit of Gran Trak 10 (1974) | `trac10/` |
+
+To add one, download `bin/tkx86p.bin` from the folder of the program, and load it into an empty drawer.
+See "Bring Data in from Windows or Linux" in the [Manual](../docs/manual.md).
+
+The other programs are all in tkx86-full.iso (Full 2027-1).
 See [Programs](../src/programs/README.md) for the list.
