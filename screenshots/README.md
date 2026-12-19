@@ -55,3 +55,9 @@ Based on KAKUTOUGI by MORI (Micom BASIC Magazine, July 1985).
 ![Dash World](dash-world.png)
 
 Based on PAC-WORLD by Tetsu Matsushima (Micom BASIC Magazine, March 1986).
+
+## TRAC 10
+
+![TRAC 10](trac10.png)
+
+A tribute to Gran Trak 10 (1974, Atari arcade). ([additional programs](../additional-programs/additional-programs.md))
