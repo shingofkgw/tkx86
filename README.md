@@ -60,7 +60,7 @@ The following sample games are based on programs from Micom BASIC Magazine (Demp
 
 - Space Battle: GIVERS by Bugtarou (March 1989)
 - Kungfu: KAKUTOUGI by MORI (July 1985)
-- Dash World: PAC-WORLD by Toru Matsushima (March 1986)
+- Dash World: PAC-WORLD by Tetsu Matsushima (March 1986)
 
 If an original author asks, the game will be removed.
 
