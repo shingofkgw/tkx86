@@ -61,3 +61,10 @@ Based on PAC-WORLD by Tetsu Matsushima (Micom BASIC Magazine, March 1986).
 ![TRAC 10](trac10.png)
 
 A tribute to Gran Trak 10 (1974, Atari arcade). ([additional programs](../additional-programs/additional-programs.md))
+
+## Wa-pro
+
+![Wa-pro](wapro.png)
+
+A Japanese word processor. Text mode, 40x25, with the Misaki font. ([additional programs](../additional-programs/additional-programs.md))
+This one was made from the screen data in a test emulator, not on QEMU.
