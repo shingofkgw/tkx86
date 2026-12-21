@@ -5,8 +5,10 @@ New programs are put here first, until they go into the next installer (.iso).
 | Program | | Folder |
 |---|---|---|
 | [TRAC 10](trac10/README.md) | drive a car around a track of dots, in the spirit of Gran Trak 10 (1974) | `trac10/` |
+| [Wa-pro](wapro/README.md) | a Japanese word processor: romaji input and kanji, in text mode (needs its dictionary too) | `wapro/` |
 
 To add one, download `bin/tkx86p.bin` from the folder of the program, and load it into an empty drawer.
+(Wa-pro also needs `dictionary/tkx86p.bin` in another drawer.)
 See "Bring Data in from Windows or Linux" in the [Manual](../docs/manual.md).
 
 The other programs are all in tkx86-full.iso (Full 2027-1).
