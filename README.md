@@ -54,6 +54,8 @@ Not included in this: the installer (tkx86-full.iso, and the older tkx86.iso) co
 
 The games in Credits below are not included in it either, as far as they use the original programs.
 
+The dictionary of Wa-pro (in [additional programs](additional-programs/additional-programs.md)) is made from SKK-JISYO.S, and is under the GNU GPL version 2 or later. See [its README](additional-programs/wapro/README.md).
+
 ## Credits
 
 The following sample games are based on programs from Micom BASIC Magazine (Dempa Shimbunsha):
@@ -77,3 +79,8 @@ The sample pictures for the Picture Viewer are in the public domain:
 
 - Hokusai Wave: The Great Wave off Kanagawa by Katsushika Hokusai (c.1831)
 - RunningHorse: The Horse in Motion by Eadweard Muybridge (1878)
+
+Wa-pro uses:
+
+- the Misaki font by Num Kadoma (littlelimit.net): free to use, copy and share
+- the SKK dictionary SKK-JISYO.S by Masahiko Sato and others (SKK Development Team): GNU GPL version 2 or later
