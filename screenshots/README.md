@@ -67,4 +67,3 @@ A tribute to Gran Trak 10 (1974, Atari arcade). ([additional programs](../additi
 ![Wa-pro](wapro.png)
 
 A Japanese word processor. Text mode, 40x25, with the Misaki font. ([additional programs](../additional-programs/additional-programs.md))
-This one was made from the screen data in a test emulator, not on QEMU.
