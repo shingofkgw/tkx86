@@ -84,3 +84,9 @@ Wa-pro uses:
 
 - the Misaki font by Num Kadoma (littlelimit.net): free to use, copy and share
 - the SKK dictionary SKK-JISYO.S by Masahiko Sato and others (SKK Development Team): GNU GPL version 2 or later
+
+The sample data of StatSheet (in [additional programs](additional-programs/additional-programs.md)):
+
+- Anscombe: Anscombe's quartet by F. J. Anscombe (1973)
+- Sleep Drugs: the sleep data of A. R. Cushny and A. R. Peebles (1905), used by "Student" (W. S. Gosset) in 1908
+- Titanic: made in the same proportions as the 2,201 people on board the Titanic (British inquiry, 1912)
