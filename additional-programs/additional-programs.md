@@ -6,6 +6,7 @@ New programs are put here first, until they go into the next installer (.iso).
 |---|---|---|
 | [TRAC 10](trac10/README.md) | drive a car around a track of dots, in the spirit of Gran Trak 10 (1974) | `trac10/` |
 | [Wa-pro](wapro/README.md) | a Japanese word processor: romaji input and kanji, in text mode (needs its dictionary too) | `wapro/` |
+| [StatSheet](statsheet/README.md) | a spreadsheet that shows statistics: press a key, and a graph and the p value appear (needs a 386 + FPU) | `statsheet/` |
 
 To add one, download `bin/tkx86p.bin` from the folder of the program, and load it into an empty drawer.
 (Wa-pro also needs `dictionary/tkx86p.bin` in another drawer.)
