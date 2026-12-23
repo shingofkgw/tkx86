@@ -67,3 +67,11 @@ A tribute to Gran Trak 10 (1974, Atari arcade). ([additional programs](../additi
 ![Wa-pro](wapro.png)
 
 A Japanese word processor. Text mode, 40x25, with the Misaki font. ([additional programs](../additional-programs/additional-programs.md))
+
+## StatSheet
+
+![StatSheet](statsheet.png)
+
+![StatSheet T-Test](statsheet-ttest.png)
+
+A spreadsheet that shows statistics. The T-Test uses the sleep data of Cushny and Peebles (1905). ([additional programs](../additional-programs/additional-programs.md))
