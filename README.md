@@ -56,6 +56,8 @@ The games in Credits below are not included in it either, as far as they use the
 
 The dictionary of Wa-pro (in [additional programs](additional-programs/additional-programs.md)) is made from SKK-JISYO.S, and is under the GNU GPL version 2 or later. See [its README](additional-programs/wapro/README.md).
 
+The city maps of TK-Map (in [additional programs](additional-programs/additional-programs.md)) are made from OpenStreetMap, and are under the Open Database License (ODbL) 1.0. See [its README](additional-programs/tk-map/README.md).
+
 ## Credits
 
 The following sample games are based on programs from Micom BASIC Magazine (Dempa Shimbunsha):
@@ -90,3 +92,9 @@ The sample data of StatSheet (in [additional programs](additional-programs/addit
 - Anscombe: Anscombe's quartet by F. J. Anscombe (1973)
 - Sleep Drugs: the sleep data of A. R. Cushny and A. R. Peebles (1905), used by "Student" (W. S. Gosset) in 1908
 - Titanic: made in the same proportions as the 2,201 people on board the Titanic (British inquiry, 1912)
+
+TK-Map uses:
+
+- the world: Natural Earth (naturalearthdata.com), public domain
+- the city maps: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0
+- the list of cities in the [City Map Data Maker](https://shingofkgw.github.io/tkx86/webtools/map-data-maker.html): Natural Earth, and GeoNames (geonames.org), CC BY 4.0
