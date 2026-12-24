@@ -874,9 +874,11 @@ c_torp:
         mov     ax, [s1]
         mov     bx, 100
         mul     bx
-        mov     si, ax
+        add     ax, 50                  ; fixed: round to the nearest sector, so a
+        mov     si, ax                  ; direction from the computer always hits
         mov     ax, [s2]
         mul     bx
+        add     ax, 50
         mov     di, ax
         dec     word [ptorp]
         PRN     "TORPEDO TRACK:"

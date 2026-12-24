@@ -39,6 +39,10 @@ the energy used by the warp engines, leaving the galaxy,
 an endless loop when the ship is dead in space,
 and the count of GREYs when a starbase is added.
 
+Fixed on 2026-12-24: a torpedo fired in the direction given by the computer
+(command 7, option 2) sometimes missed by one sector. Now it always goes to the GREY,
+unless something is in the way.
+
 ## For engineers
 
 - 8086 only. Loaded to 5000:0000 (CS=DS=ES=SS=5000, SP=0000), ends with INT 20h.
