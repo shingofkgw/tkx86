@@ -75,3 +75,11 @@ A Japanese word processor. Text mode, 40x25, with the Misaki font. ([additional 
 ![StatSheet T-Test](statsheet-ttest.png)
 
 A spreadsheet that shows statistics. The T-Test uses the sleep data of Cushny and Peebles (1905). ([additional programs](../additional-programs/additional-programs.md))
+
+## TK-Map
+
+![TK-Map](tk-map.png)
+
+![TK-Map Kyoto](tk-map-kyoto.png)
+
+A map of the world in text mode, and the map of Kyoto. World: Natural Earth. Kyoto: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). ([additional programs](../additional-programs/additional-programs.md))
