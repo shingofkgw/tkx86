@@ -46,6 +46,9 @@ A tribute to pedit5 "The Dungeon" (PLATO, 1975) by Rusty Rutherford.
 The code was written from scratch for TKx86. The dungeon map
 and the pictures are original, not copied from PLATO.
 
+Fixed on 2026-12-24: the lasting spells now working (LIGHT, ESP, SPEED, SENSE, WARD)
+are shown at the top right of the screen. Before, they worked but were not shown.
+
 ## For engineers
 
 - 8086 only. Loaded to 5000:0000 (CS=DS=SS=5000), ends with INT 20h.

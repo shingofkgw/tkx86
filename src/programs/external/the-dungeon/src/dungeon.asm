@@ -2018,6 +2018,7 @@ draw_view:
         mov     dl, 62
         mov     al, [cq2]
         call    vnum8
+        call    show_effects            ; fixed: the spells now working
         ; the log
         mov     si, logbuf
         mov     dx, (19 << 8) | X0
