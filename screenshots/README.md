@@ -83,3 +83,15 @@ A spreadsheet that shows statistics. The T-Test uses the sleep data of Cushny an
 ![TK-Map Kyoto](tk-map-kyoto.png)
 
 A map of the world in text mode, and the map of Kyoto. World: Natural Earth. Kyoto: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). ([additional programs](../additional-programs/additional-programs.md))
+
+## TK-MIDI
+
+![TK-MIDI](tk-midi.png)
+
+![TK-MIDI Roll](tk-midi-roll.png)
+
+![TK-MIDI Score](tk-midi-score.png)
+
+![TK-MIDI Edit](tk-midi-edit.png)
+
+A MIDI player and editor in text mode, playing Canon in D by Johann Pachelbel, arranged by Claude (AI). ([additional programs](../additional-programs/additional-programs.md))
