@@ -98,3 +98,7 @@ TK-Map uses:
 - the world: Natural Earth (naturalearthdata.com), public domain
 - the city maps: map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0
 - the list of cities in the [City Map Data Maker](https://shingofkgw.github.io/tkx86/webtools/map-data-maker.html): Natural Earth, and GeoNames (geonames.org), CC BY 4.0
+
+The sample song of TK-MIDI (in [additional programs](additional-programs/additional-programs.md)):
+
+- Canon in D by Johann Pachelbel (1653-1706), public domain. Arranged by Claude (AI)
